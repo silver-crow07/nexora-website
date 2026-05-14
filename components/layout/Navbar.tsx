@@ -3,13 +3,9 @@
 import { useEffect, useState } from "react";
 import clsx from "clsx";
 import Button from "../ui/Button";
+import { siteData } from "@/data/siteData";
 
-const links = [
-  { name: "Home", href: "#home" },
-  { name: "Services", href: "#services" },
-  { name: "About", href: "#about" },
-  { name: "Contact", href: "#contact" },
-];
+const links = siteData.navigation;
 
 export default function Navbar() {
   const [active, setActive] = useState("#home");

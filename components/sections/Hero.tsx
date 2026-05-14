@@ -5,7 +5,10 @@ import Button from "@/components/ui/Button";
 
 export default function Hero() {
     return (
-        <section className="relative min-h-screen flex items-center justify-center overflow-hidden px-6" id="home">
+        <section
+            id="home"
+            className="relative min-h-screen flex items-center justify-center overflow-hidden px-6 pt-32 md:pt-40"
+        >
 
             <div className="glow top-20 left-10"></div>
             <div className="glow bottom-10 right-10"></div>
